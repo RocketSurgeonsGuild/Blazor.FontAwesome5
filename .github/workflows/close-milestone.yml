@@ -71,12 +71,12 @@ jobs:
         with:
           title: 'v${{ steps.gitversion.outputs.majorMinorPatch }}'
       - name: sync milestones
-        uses: RocketSurgeonsGuild/actions/sync-milestone@v0.3.15
+        uses: RocketSurgeonsGuild/actions/sync-milestone@v0.5.0
         with:
           default-label: ':sparkles: mysterious'
           github-token: '${{ secrets.GITHUB_TOKEN }}'
       - name: 📲 Install GitReleaseManager
-        uses: gittools/actions/gitreleasemanager/setup@v4.5.0
+        uses: gittools/actions/gitreleasemanager/setup@v4.7.2
         with:
           versionSpec: '0.18.0'
       - name: Get Repo and Owner
